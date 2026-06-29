@@ -1,0 +1,86 @@
+{
+  "sub_game_id": 1,
+  "grid_size": [
+    2,
+    2
+  ],
+  "winner": "cop",
+  "moves": 2,
+  "capture": true,
+  "cop_score": 20,
+  "thief_score": 5,
+  "initial_positions": {
+    "cop": {
+      "row": 1,
+      "col": 0
+    },
+    "thief": {
+      "row": 1,
+      "col": 1
+    }
+  },
+  "final_positions": {
+    "cop": {
+      "row": 1,
+      "col": 1
+    },
+    "thief": {
+      "row": 1,
+      "col": 1
+    }
+  },
+  "barriers": [
+    {
+      "row": 1,
+      "col": 0
+    }
+  ],
+  "turns": [
+    {
+      "turn": 1,
+      "cop_pos": {
+        "row": 1,
+        "col": 0
+      },
+      "thief_pos": {
+        "row": 0,
+        "col": 1
+      },
+      "barriers": [
+        {
+          "row": 1,
+          "col": 0
+        }
+      ],
+      "cop_action": "barrier",
+      "thief_action": "up",
+      "cop_message": "My radar suggests the thief is somewhere to the east. Adjusting pursuit angle.",
+      "thief_message": "I will feint west and then cut back \u2014 unpredictability is my best ally.",
+      "distance": 2,
+      "capture": false
+    },
+    {
+      "turn": 2,
+      "cop_pos": {
+        "row": 1,
+        "col": 1
+      },
+      "thief_pos": {
+        "row": 1,
+        "col": 1
+      },
+      "barriers": [
+        {
+          "row": 1,
+          "col": 0
+        }
+      ],
+      "cop_action": "right",
+      "thief_action": "down",
+      "cop_message": "Scanning the north-east quadrant \u2014 the suspect cannot hide forever.",
+      "thief_message": "I may head toward row 0 to throw off the pursuit.",
+      "distance": 0,
+      "capture": true
+    }
+  ]
+}

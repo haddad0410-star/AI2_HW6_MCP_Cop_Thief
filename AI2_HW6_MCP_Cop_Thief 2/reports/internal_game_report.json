@@ -1,0 +1,4530 @@
+{
+  "group_name": "Edward-Donia-HW6",
+  "students": [
+    {
+      "name": "Edward Haddad",
+      "id": "214083115"
+    },
+    {
+      "name": "Donia Naser",
+      "id": "212810493"
+    }
+  ],
+  "github_repo": "https://github.com/haddad0410-star/AI2_HW6_MCP_Cop_Thief",
+  "cop_mcp_url": "http://localhost:8001/mcp",
+  "thief_mcp_url": "http://localhost:8002/mcp",
+  "timezone": "Asia/Jerusalem",
+  "config": {
+    "version": "1.00",
+    "group_name": "Edward-Donia-HW6",
+    "students": [
+      {
+        "name": "Edward Haddad",
+        "id": "214083115"
+      },
+      {
+        "name": "Donia Naser",
+        "id": "212810493"
+      }
+    ],
+    "github_repo": "https://github.com/haddad0410-star/AI2_HW6_MCP_Cop_Thief",
+    "cop_mcp_url": "http://localhost:8001/mcp",
+    "thief_mcp_url": "http://localhost:8002/mcp",
+    "timezone": "Asia/Jerusalem",
+    "grid_size": [
+      5,
+      5
+    ],
+    "max_moves": 25,
+    "num_games": 6,
+    "max_barriers": 5,
+    "turn_order": "thief_first",
+    "allow_diagonal": false,
+    "random_seed": 42,
+    "observation_radius": 2,
+    "scoring": {
+      "cop_win": 20,
+      "thief_win": 10,
+      "cop_loss": 5,
+      "thief_loss": 5
+    },
+    "gmail": {
+      "recipient": "rmisegal+uoh26b@gmail.com",
+      "dry_run": true,
+      "credentials_dir_env": "GOOGLE_CREDENTIALS_DIR"
+    }
+  },
+  "sub_games": [
+    {
+      "sub_game_id": 1,
+      "grid_size": [
+        5,
+        5
+      ],
+      "winner": "thief",
+      "moves": 25,
+      "capture": false,
+      "cop_score": 5,
+      "thief_score": 10,
+      "initial_positions": {
+        "cop": {
+          "row": 0,
+          "col": 1
+        },
+        "thief": {
+          "row": 4,
+          "col": 1
+        }
+      },
+      "final_positions": {
+        "cop": {
+          "row": 0,
+          "col": 2
+        },
+        "thief": {
+          "row": 0,
+          "col": 4
+        }
+      },
+      "barriers": [
+        {
+          "row": 0,
+          "col": 1
+        },
+        {
+          "row": 1,
+          "col": 1
+        },
+        {
+          "row": 2,
+          "col": 1
+        },
+        {
+          "row": 2,
+          "col": 2
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "cop_pos": {
+            "row": 0,
+            "col": 0
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "barriers": [],
+          "cop_action": "left",
+          "thief_action": "up",
+          "cop_message": "Closing in from the north-east side; barriers are being considered to cut off retreat.",
+          "thief_message": "I am slipping toward the north edge to exploit any open lanes.",
+          "distance": 4,
+          "capture": false
+        },
+        {
+          "turn": 2,
+          "cop_pos": {
+            "row": 0,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "barriers": [],
+          "cop_action": "right",
+          "thief_action": "up",
+          "cop_message": "Scanning the south quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 3,
+          "cop_pos": {
+            "row": 0,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "down",
+          "cop_message": "Scanning the south quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "I may head toward row 3 to throw off the pursuit.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 4,
+          "cop_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "up",
+          "cop_message": "Closing in from the north side; barriers are being considered to cut off retreat.",
+          "thief_message": "The north flank looks open. Moving to maximise my escape options.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 5,
+          "cop_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "down",
+          "cop_message": "My radar suggests the thief is somewhere to the south. Adjusting pursuit angle.",
+          "thief_message": "Detecting pressure from north; maintaining distance and scanning for exits.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 6,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "right",
+          "cop_message": "I have identified a potential hiding zone near row 1 and will intercept.",
+          "thief_message": "The north flank looks open. Moving to maximise my escape options.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 7,
+          "cop_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "right",
+          "cop_message": "I have identified a potential hiding zone near row 2 and will intercept.",
+          "thief_message": "I am slipping toward the north-west edge to exploit any open lanes.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 8,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I am deploying a barrier to seal the east escape path.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 9,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "up",
+          "cop_message": "Scanning the east quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "The west flank looks open. Moving to maximise my escape options.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 10,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "right",
+          "thief_action": "down",
+          "cop_message": "I am narrowing the search toward the north-east corridor and may block an escape route.",
+          "thief_message": "I am slipping toward the east edge to exploit any open lanes.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 11,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "No sign of the target yet. Expanding search radius toward east.",
+          "thief_message": "I may head toward row 4 to throw off the pursuit.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 12,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I am deploying a barrier to seal the east escape path.",
+          "thief_message": "The west flank looks open. Moving to maximise my escape options.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 13,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I am narrowing the search toward the east corridor and may block an escape route.",
+          "thief_message": "I will feint west and then cut back \u2014 unpredictability is my best ally.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 14,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "Scanning the east quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "I am slipping toward the west edge to exploit any open lanes.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 15,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "No sign of the target yet. Expanding search radius toward east.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 16,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I am deploying a barrier to seal the east escape path.",
+          "thief_message": "I think the cop is somewhere to the west, so I will avoid that corridor.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 17,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "Closing in from the east side; barriers are being considered to cut off retreat.",
+          "thief_message": "I think the cop is somewhere to the west, so I will avoid that corridor.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 18,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "Scanning the east quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "I will feint west and then cut back \u2014 unpredictability is my best ally.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 19,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "Closing in from the east side; barriers are being considered to cut off retreat.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 20,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "My radar suggests the thief is somewhere to the east. Adjusting pursuit angle.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 21,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I am narrowing the search toward the east corridor and may block an escape route.",
+          "thief_message": "I think the cop is somewhere to the west, so I will avoid that corridor.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 22,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I am deploying a barrier to seal the east escape path.",
+          "thief_message": "I may head toward row 0 to throw off the pursuit.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 23,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 2
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "up",
+          "cop_message": "Closing in from the east side; barriers are being considered to cut off retreat.",
+          "thief_message": "Detecting pressure from west; maintaining distance and scanning for exits.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 24,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 0,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 2
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I believe the thief has moved north-east. Pivoting my approach accordingly.",
+          "thief_message": "I may head toward row 4 to throw off the pursuit.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 25,
+          "cop_pos": {
+            "row": 0,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 0,
+            "col": 4
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 1
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 1
+            },
+            {
+              "row": 2,
+              "col": 2
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "right",
+          "cop_message": "I believe the thief has moved north-east. Pivoting my approach accordingly.",
+          "thief_message": "I am slipping toward the south-west edge to exploit any open lanes.",
+          "distance": 2,
+          "capture": false
+        }
+      ]
+    },
+    {
+      "sub_game_id": 2,
+      "grid_size": [
+        5,
+        5
+      ],
+      "winner": "cop",
+      "moves": 20,
+      "capture": true,
+      "cop_score": 20,
+      "thief_score": 5,
+      "initial_positions": {
+        "cop": {
+          "row": 1,
+          "col": 3
+        },
+        "thief": {
+          "row": 4,
+          "col": 1
+        }
+      },
+      "final_positions": {
+        "cop": {
+          "row": 1,
+          "col": 0
+        },
+        "thief": {
+          "row": 1,
+          "col": 0
+        }
+      },
+      "barriers": [
+        {
+          "row": 2,
+          "col": 3
+        },
+        {
+          "row": 4,
+          "col": 2
+        },
+        {
+          "row": 4,
+          "col": 1
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "cop_pos": {
+            "row": 0,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "barriers": [],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "Closing in from the east side; barriers are being considered to cut off retreat.",
+          "thief_message": "I think the cop is somewhere to the south, so I will avoid that corridor.",
+          "distance": 5,
+          "capture": false
+        },
+        {
+          "turn": 2,
+          "cop_pos": {
+            "row": 0,
+            "col": 4
+          },
+          "thief_pos": {
+            "row": 4,
+            "col": 1
+          },
+          "barriers": [],
+          "cop_action": "right",
+          "thief_action": "down",
+          "cop_message": "I am deploying a barrier to seal the south-east escape path.",
+          "thief_message": "I am slipping toward the north-east edge to exploit any open lanes.",
+          "distance": 7,
+          "capture": false
+        },
+        {
+          "turn": 3,
+          "cop_pos": {
+            "row": 0,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "barriers": [],
+          "cop_action": "left",
+          "thief_action": "up",
+          "cop_message": "Scanning the south-west quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 5,
+          "capture": false
+        },
+        {
+          "turn": 4,
+          "cop_pos": {
+            "row": 0,
+            "col": 4
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 2
+          },
+          "barriers": [],
+          "cop_action": "right",
+          "thief_action": "right",
+          "cop_message": "I have identified a potential hiding zone near row 0 and will intercept.",
+          "thief_message": "Detecting pressure from north-east; maintaining distance and scanning for exits.",
+          "distance": 5,
+          "capture": false
+        },
+        {
+          "turn": 5,
+          "cop_pos": {
+            "row": 0,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "barriers": [],
+          "cop_action": "left",
+          "thief_action": "up",
+          "cop_message": "No sign of the target yet. Expanding search radius toward south-east.",
+          "thief_message": "I may head toward row 0 to throw off the pursuit.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 6,
+          "cop_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "barriers": [],
+          "cop_action": "down",
+          "thief_action": "up",
+          "cop_message": "Scanning the north quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 7,
+          "cop_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "barriers": [],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I am deploying a barrier to seal the west escape path.",
+          "thief_message": "I am slipping toward the east edge to exploit any open lanes.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 8,
+          "cop_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 3
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "up",
+          "cop_message": "I have identified a potential hiding zone near row 2 and will intercept.",
+          "thief_message": "I am slipping toward the east edge to exploit any open lanes.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 9,
+          "cop_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 3
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "left",
+          "cop_message": "My radar suggests the thief is somewhere to the north-west. Adjusting pursuit angle.",
+          "thief_message": "I will feint south-east and then cut back \u2014 unpredictability is my best ally.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 10,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 3
+            }
+          ],
+          "cop_action": "left",
+          "thief_action": "down",
+          "cop_message": "Scanning the west quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "The east flank looks open. Moving to maximise my escape options.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 11,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 3
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "Closing in from the south-west side; barriers are being considered to cut off retreat.",
+          "thief_message": "I think the cop is somewhere to the north-east, so I will avoid that corridor.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 12,
+          "cop_pos": {
+            "row": 3,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 4,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 3
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I have identified a potential hiding zone near row 2 and will intercept.",
+          "thief_message": "I think the cop is somewhere to the north-east, so I will avoid that corridor.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 13,
+          "cop_pos": {
+            "row": 4,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 4,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 3
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "left",
+          "cop_message": "I believe the thief has moved south-west. Pivoting my approach accordingly.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 14,
+          "cop_pos": {
+            "row": 4,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 3
+            },
+            {
+              "row": 4,
+              "col": 2
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "up",
+          "cop_message": "I am deploying a barrier to seal the west escape path.",
+          "thief_message": "I think the cop is somewhere to the east, so I will avoid that corridor.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 15,
+          "cop_pos": {
+            "row": 4,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 4,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 3
+            },
+            {
+              "row": 4,
+              "col": 2
+            }
+          ],
+          "cop_action": "left",
+          "thief_action": "down",
+          "cop_message": "Closing in from the north side; barriers are being considered to cut off retreat.",
+          "thief_message": "I may head toward row 0 to throw off the pursuit.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 16,
+          "cop_pos": {
+            "row": 4,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 3
+            },
+            {
+              "row": 4,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 1
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "up",
+          "cop_message": "I believe the thief has moved west. Pivoting my approach accordingly.",
+          "thief_message": "I may head toward row 2 to throw off the pursuit.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 17,
+          "cop_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 3
+            },
+            {
+              "row": 4,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I have identified a potential hiding zone near row 4 and will intercept.",
+          "thief_message": "The south-east flank looks open. Moving to maximise my escape options.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 18,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 3
+            },
+            {
+              "row": 4,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I have identified a potential hiding zone near row 3 and will intercept.",
+          "thief_message": "I think the cop is somewhere to the south-east, so I will avoid that corridor.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 19,
+          "cop_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 0,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 3
+            },
+            {
+              "row": 4,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "No sign of the target yet. Expanding search radius toward north-west.",
+          "thief_message": "The cop appears to be approaching from south-east; executing a diversionary route.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 20,
+          "cop_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 3
+            },
+            {
+              "row": 4,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 1
+            }
+          ],
+          "cop_action": "left",
+          "thief_action": "down",
+          "cop_message": "Closing in from the north-west side; barriers are being considered to cut off retreat.",
+          "thief_message": "The cop appears to be approaching from south-east; executing a diversionary route.",
+          "distance": 0,
+          "capture": true
+        }
+      ]
+    },
+    {
+      "sub_game_id": 3,
+      "grid_size": [
+        5,
+        5
+      ],
+      "winner": "thief",
+      "moves": 25,
+      "capture": false,
+      "cop_score": 5,
+      "thief_score": 10,
+      "initial_positions": {
+        "cop": {
+          "row": 2,
+          "col": 3
+        },
+        "thief": {
+          "row": 1,
+          "col": 1
+        }
+      },
+      "final_positions": {
+        "cop": {
+          "row": 2,
+          "col": 1
+        },
+        "thief": {
+          "row": 1,
+          "col": 0
+        }
+      },
+      "barriers": [
+        {
+          "row": 0,
+          "col": 2
+        },
+        {
+          "row": 1,
+          "col": 2
+        },
+        {
+          "row": 3,
+          "col": 2
+        },
+        {
+          "row": 1,
+          "col": 1
+        },
+        {
+          "row": 3,
+          "col": 1
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "cop_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "barriers": [],
+          "cop_action": "up",
+          "thief_action": "down",
+          "cop_message": "I believe the thief has moved north-west. Pivoting my approach accordingly.",
+          "thief_message": "The south-east flank looks open. Moving to maximise my escape options.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 2,
+          "cop_pos": {
+            "row": 0,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "barriers": [],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "Closing in from the west side; barriers are being considered to cut off retreat.",
+          "thief_message": "Detecting pressure from north-west; maintaining distance and scanning for exits.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 3,
+          "cop_pos": {
+            "row": 0,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "barriers": [],
+          "cop_action": "left",
+          "thief_action": "right",
+          "cop_message": "Closing in from the north side; barriers are being considered to cut off retreat.",
+          "thief_message": "I am slipping toward the north edge to exploit any open lanes.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 4,
+          "cop_pos": {
+            "row": 0,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "down",
+          "cop_message": "I am narrowing the search toward the south corridor and may block an escape route.",
+          "thief_message": "I think the cop is somewhere to the north, so I will avoid that corridor.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 5,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I am narrowing the search toward the south corridor and may block an escape route.",
+          "thief_message": "I will feint north and then cut back \u2014 unpredictability is my best ally.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 6,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "left",
+          "cop_message": "Closing in from the south side; barriers are being considered to cut off retreat.",
+          "thief_message": "Detecting pressure from north; maintaining distance and scanning for exits.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 7,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 4,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I have identified a potential hiding zone near row 1 and will intercept.",
+          "thief_message": "The west flank looks open. Moving to maximise my escape options.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 8,
+          "cop_pos": {
+            "row": 3,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "up",
+          "cop_message": "No sign of the target yet. Expanding search radius toward south-west.",
+          "thief_message": "I think the cop is somewhere to the south-east, so I will avoid that corridor.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 9,
+          "cop_pos": {
+            "row": 3,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "up",
+          "cop_message": "No sign of the target yet. Expanding search radius toward west.",
+          "thief_message": "I think the cop is somewhere to the east, so I will avoid that corridor.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 10,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I believe the thief has moved north-west. Pivoting my approach accordingly.",
+          "thief_message": "I think the cop is somewhere to the south-east, so I will avoid that corridor.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 11,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            }
+          ],
+          "cop_action": "left",
+          "thief_action": "left",
+          "cop_message": "Scanning the north-west quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 12,
+          "cop_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 0,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I am deploying a barrier to seal the north-west escape path.",
+          "thief_message": "Detecting pressure from south-east; maintaining distance and scanning for exits.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 13,
+          "cop_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "down",
+          "cop_message": "Closing in from the north-west side; barriers are being considered to cut off retreat.",
+          "thief_message": "The cop appears to be approaching from south-east; executing a diversionary route.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 14,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I have identified a potential hiding zone near row 1 and will intercept.",
+          "thief_message": "I may head toward row 1 to throw off the pursuit.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 15,
+          "cop_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "Scanning the west quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "I am slipping toward the east edge to exploit any open lanes.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 16,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "Scanning the west quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "I think the cop is somewhere to the east, so I will avoid that corridor.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 17,
+          "cop_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I am narrowing the search toward the west corridor and may block an escape route.",
+          "thief_message": "The cop appears to be approaching from east; executing a diversionary route.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 18,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "Closing in from the west side; barriers are being considered to cut off retreat.",
+          "thief_message": "The east flank looks open. Moving to maximise my escape options.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 19,
+          "cop_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I believe the thief has moved west. Pivoting my approach accordingly.",
+          "thief_message": "The east flank looks open. Moving to maximise my escape options.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 20,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I am narrowing the search toward the west corridor and may block an escape route.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 21,
+          "cop_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "No sign of the target yet. Expanding search radius toward west.",
+          "thief_message": "I am slipping toward the east edge to exploit any open lanes.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 22,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I believe the thief has moved west. Pivoting my approach accordingly.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 23,
+          "cop_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I believe the thief has moved west. Pivoting my approach accordingly.",
+          "thief_message": "Detecting pressure from east; maintaining distance and scanning for exits.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 24,
+          "cop_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 3,
+              "col": 1
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "up",
+          "cop_message": "Closing in from the west side; barriers are being considered to cut off retreat.",
+          "thief_message": "I am slipping toward the east edge to exploit any open lanes.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 25,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 0,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            },
+            {
+              "row": 3,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I am narrowing the search toward the north-west corridor and may block an escape route.",
+          "thief_message": "I am slipping toward the south-east edge to exploit any open lanes.",
+          "distance": 2,
+          "capture": false
+        }
+      ]
+    },
+    {
+      "sub_game_id": 4,
+      "grid_size": [
+        5,
+        5
+      ],
+      "winner": "cop",
+      "moves": 24,
+      "capture": true,
+      "cop_score": 20,
+      "thief_score": 5,
+      "initial_positions": {
+        "cop": {
+          "row": 2,
+          "col": 4
+        },
+        "thief": {
+          "row": 1,
+          "col": 4
+        }
+      },
+      "final_positions": {
+        "cop": {
+          "row": 1,
+          "col": 0
+        },
+        "thief": {
+          "row": 1,
+          "col": 0
+        }
+      },
+      "barriers": [
+        {
+          "row": 2,
+          "col": 4
+        },
+        {
+          "row": 1,
+          "col": 4
+        },
+        {
+          "row": 1,
+          "col": 3
+        },
+        {
+          "row": 1,
+          "col": 2
+        },
+        {
+          "row": 2,
+          "col": 1
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "cop_pos": {
+            "row": 2,
+            "col": 4
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "left",
+          "cop_message": "I believe the thief has moved north. Pivoting my approach accordingly.",
+          "thief_message": "The cop appears to be approaching from south; executing a diversionary route.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 2,
+          "cop_pos": {
+            "row": 1,
+            "col": 4
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "left",
+          "cop_message": "Scanning the north-west quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "I think the cop is somewhere to the south-east, so I will avoid that corridor.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 3,
+          "cop_pos": {
+            "row": 1,
+            "col": 4
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "down",
+          "cop_message": "Scanning the west quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "I will feint east and then cut back \u2014 unpredictability is my best ally.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 4,
+          "cop_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            }
+          ],
+          "cop_action": "left",
+          "thief_action": "up",
+          "cop_message": "Closing in from the south side; barriers are being considered to cut off retreat.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 5,
+          "cop_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "No sign of the target yet. Expanding search radius toward west.",
+          "thief_message": "Detecting pressure from east; maintaining distance and scanning for exits.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 6,
+          "cop_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "Closing in from the west side; barriers are being considered to cut off retreat.",
+          "thief_message": "Detecting pressure from east; maintaining distance and scanning for exits.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 7,
+          "cop_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "down",
+          "cop_message": "No sign of the target yet. Expanding search radius toward west.",
+          "thief_message": "I think the cop is somewhere to the east, so I will avoid that corridor.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 8,
+          "cop_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "My radar suggests the thief is somewhere to the south-west. Adjusting pursuit angle.",
+          "thief_message": "I may head toward row 1 to throw off the pursuit.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 9,
+          "cop_pos": {
+            "row": 3,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "left",
+          "cop_message": "Scanning the south-west quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "I will feint north-east and then cut back \u2014 unpredictability is my best ally.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 10,
+          "cop_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "Scanning the west quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "I may head toward row 4 to throw off the pursuit.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 11,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            }
+          ],
+          "cop_action": "left",
+          "thief_action": "up",
+          "cop_message": "My radar suggests the thief is somewhere to the west. Adjusting pursuit angle.",
+          "thief_message": "I may head toward row 2 to throw off the pursuit.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 12,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 0,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "Scanning the north-west quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "I will feint south-east and then cut back \u2014 unpredictability is my best ally.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 13,
+          "cop_pos": {
+            "row": 0,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 0,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "left",
+          "cop_message": "I have identified a potential hiding zone near row 1 and will intercept.",
+          "thief_message": "I may head toward row 4 to throw off the pursuit.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 14,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "My radar suggests the thief is somewhere to the west. Adjusting pursuit angle.",
+          "thief_message": "The east flank looks open. Moving to maximise my escape options.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 15,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "My radar suggests the thief is somewhere to the west. Adjusting pursuit angle.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 16,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I have identified a potential hiding zone near row 2 and will intercept.",
+          "thief_message": "I am slipping toward the east edge to exploit any open lanes.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 17,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "down",
+          "cop_message": "Scanning the west quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "I think the cop is somewhere to the east, so I will avoid that corridor.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 18,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "up",
+          "cop_message": "Closing in from the north-east side; barriers are being considered to cut off retreat.",
+          "thief_message": "The cop appears to be approaching from south; executing a diversionary route.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 19,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "left",
+          "thief_action": "down",
+          "cop_message": "I believe the thief has moved north-east. Pivoting my approach accordingly.",
+          "thief_message": "I think the cop is somewhere to the west, so I will avoid that corridor.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 20,
+          "cop_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I am narrowing the search toward the west corridor and may block an escape route.",
+          "thief_message": "I am slipping toward the east edge to exploit any open lanes.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 21,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "My radar suggests the thief is somewhere to the west. Adjusting pursuit angle.",
+          "thief_message": "I may head toward row 3 to throw off the pursuit.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 22,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "up",
+          "cop_message": "I have identified a potential hiding zone near row 2 and will intercept.",
+          "thief_message": "I will feint east and then cut back \u2014 unpredictability is my best ally.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 23,
+          "cop_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 0,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I have identified a potential hiding zone near row 2 and will intercept.",
+          "thief_message": "Detecting pressure from south-east; maintaining distance and scanning for exits.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 24,
+          "cop_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 2,
+              "col": 1
+            }
+          ],
+          "cop_action": "left",
+          "thief_action": "down",
+          "cop_message": "No sign of the target yet. Expanding search radius toward north-west.",
+          "thief_message": "I may head toward row 3 to throw off the pursuit.",
+          "distance": 0,
+          "capture": true
+        }
+      ]
+    },
+    {
+      "sub_game_id": 5,
+      "grid_size": [
+        5,
+        5
+      ],
+      "winner": "thief",
+      "moves": 25,
+      "capture": false,
+      "cop_score": 5,
+      "thief_score": 10,
+      "initial_positions": {
+        "cop": {
+          "row": 4,
+          "col": 4
+        },
+        "thief": {
+          "row": 1,
+          "col": 4
+        }
+      },
+      "final_positions": {
+        "cop": {
+          "row": 3,
+          "col": 1
+        },
+        "thief": {
+          "row": 4,
+          "col": 4
+        }
+      },
+      "barriers": [
+        {
+          "row": 2,
+          "col": 4
+        },
+        {
+          "row": 3,
+          "col": 3
+        },
+        {
+          "row": 2,
+          "col": 2
+        },
+        {
+          "row": 1,
+          "col": 2
+        },
+        {
+          "row": 1,
+          "col": 1
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "cop_pos": {
+            "row": 3,
+            "col": 4
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "barriers": [],
+          "cop_action": "up",
+          "thief_action": "left",
+          "cop_message": "I have identified a potential hiding zone near row 4 and will intercept.",
+          "thief_message": "I am slipping toward the north-east edge to exploit any open lanes.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 2,
+          "cop_pos": {
+            "row": 2,
+            "col": 4
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "barriers": [],
+          "cop_action": "up",
+          "thief_action": "down",
+          "cop_message": "No sign of the target yet. Expanding search radius toward east.",
+          "thief_message": "Detecting pressure from south; maintaining distance and scanning for exits.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 3,
+          "cop_pos": {
+            "row": 2,
+            "col": 4
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "up",
+          "cop_message": "I am deploying a barrier to seal the west escape path.",
+          "thief_message": "Detecting pressure from east; maintaining distance and scanning for exits.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 4,
+          "cop_pos": {
+            "row": 1,
+            "col": 4
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "left",
+          "cop_message": "Closing in from the north-west side; barriers are being considered to cut off retreat.",
+          "thief_message": "The south-east flank looks open. Moving to maximise my escape options.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 5,
+          "cop_pos": {
+            "row": 1,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            }
+          ],
+          "cop_action": "left",
+          "thief_action": "down",
+          "cop_message": "I am deploying a barrier to seal the west escape path.",
+          "thief_message": "Detecting pressure from east; maintaining distance and scanning for exits.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 6,
+          "cop_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I have identified a potential hiding zone near row 1 and will intercept.",
+          "thief_message": "The cop appears to be approaching from north-east; executing a diversionary route.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 7,
+          "cop_pos": {
+            "row": 3,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "left",
+          "cop_message": "I have identified a potential hiding zone near row 2 and will intercept.",
+          "thief_message": "I may head toward row 1 to throw off the pursuit.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 8,
+          "cop_pos": {
+            "row": 3,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "up",
+          "cop_message": "I am deploying a barrier to seal the west escape path.",
+          "thief_message": "Detecting pressure from east; maintaining distance and scanning for exits.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 9,
+          "cop_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I have identified a potential hiding zone near row 3 and will intercept.",
+          "thief_message": "The cop appears to be approaching from north-east; executing a diversionary route.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 10,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            }
+          ],
+          "cop_action": "left",
+          "thief_action": "right",
+          "cop_message": "I believe the thief has moved north. Pivoting my approach accordingly.",
+          "thief_message": "I think the cop is somewhere to the north-east, so I will avoid that corridor.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 11,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "left",
+          "cop_message": "I believe the thief has moved north. Pivoting my approach accordingly.",
+          "thief_message": "I will feint south and then cut back \u2014 unpredictability is my best ally.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 12,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 0,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "Closing in from the north-west side; barriers are being considered to cut off retreat.",
+          "thief_message": "I am slipping toward the south-east edge to exploit any open lanes.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 13,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 0,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "left",
+          "cop_message": "Closing in from the north-west side; barriers are being considered to cut off retreat.",
+          "thief_message": "I am slipping toward the south-east edge to exploit any open lanes.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 14,
+          "cop_pos": {
+            "row": 0,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "down",
+          "cop_message": "Scanning the north-east quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "The cop appears to be approaching from east; executing a diversionary route.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 15,
+          "cop_pos": {
+            "row": 0,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "left",
+          "thief_action": "down",
+          "cop_message": "I am deploying a barrier to seal the south-east escape path.",
+          "thief_message": "The north-east flank looks open. Moving to maximise my escape options.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 16,
+          "cop_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I have identified a potential hiding zone near row 0 and will intercept.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 17,
+          "cop_pos": {
+            "row": 0,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 4,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "down",
+          "cop_message": "No sign of the target yet. Expanding search radius toward south.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 5,
+          "capture": false
+        },
+        {
+          "turn": 18,
+          "cop_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 4,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "right",
+          "cop_message": "Scanning the south-east quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "I will feint south-east and then cut back \u2014 unpredictability is my best ally.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 19,
+          "cop_pos": {
+            "row": 0,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I am narrowing the search toward the north-east corridor and may block an escape route.",
+          "thief_message": "The south flank looks open. Moving to maximise my escape options.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 20,
+          "cop_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "up",
+          "cop_message": "I am deploying a barrier to seal the west escape path.",
+          "thief_message": "I may head toward row 3 to throw off the pursuit.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 21,
+          "cop_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "down",
+          "cop_message": "I am deploying a barrier to seal the south escape path.",
+          "thief_message": "I may head toward row 3 to throw off the pursuit.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 22,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 4,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "Scanning the south quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 23,
+          "cop_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 4,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "right",
+          "cop_message": "My radar suggests the thief is somewhere to the south. Adjusting pursuit angle.",
+          "thief_message": "I may head toward row 0 to throw off the pursuit.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 24,
+          "cop_pos": {
+            "row": 4,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 4,
+            "col": 3
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "right",
+          "cop_message": "I am deploying a barrier to seal the south-east escape path.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 25,
+          "cop_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 4,
+            "col": 4
+          },
+          "barriers": [
+            {
+              "row": 2,
+              "col": 4
+            },
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "right",
+          "cop_message": "My radar suggests the thief is somewhere to the east. Adjusting pursuit angle.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 4,
+          "capture": false
+        }
+      ]
+    },
+    {
+      "sub_game_id": 6,
+      "grid_size": [
+        5,
+        5
+      ],
+      "winner": "thief",
+      "moves": 25,
+      "capture": false,
+      "cop_score": 5,
+      "thief_score": 10,
+      "initial_positions": {
+        "cop": {
+          "row": 1,
+          "col": 4
+        },
+        "thief": {
+          "row": 2,
+          "col": 1
+        }
+      },
+      "final_positions": {
+        "cop": {
+          "row": 2,
+          "col": 1
+        },
+        "thief": {
+          "row": 2,
+          "col": 0
+        }
+      },
+      "barriers": [
+        {
+          "row": 3,
+          "col": 3
+        },
+        {
+          "row": 1,
+          "col": 2
+        },
+        {
+          "row": 4,
+          "col": 2
+        },
+        {
+          "row": 4,
+          "col": 1
+        },
+        {
+          "row": 3,
+          "col": 1
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "cop_pos": {
+            "row": 2,
+            "col": 4
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "barriers": [],
+          "cop_action": "down",
+          "thief_action": "up",
+          "cop_message": "No sign of the target yet. Expanding search radius toward south-east.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 4,
+          "capture": false
+        },
+        {
+          "turn": 2,
+          "cop_pos": {
+            "row": 3,
+            "col": 4
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "barriers": [],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I am narrowing the search toward the south-east corridor and may block an escape route.",
+          "thief_message": "I am slipping toward the south-east edge to exploit any open lanes.",
+          "distance": 4,
+          "capture": false
+        },
+        {
+          "turn": 3,
+          "cop_pos": {
+            "row": 4,
+            "col": 4
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "barriers": [],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "No sign of the target yet. Expanding search radius toward west.",
+          "thief_message": "I think the cop is somewhere to the east, so I will avoid that corridor.",
+          "distance": 4,
+          "capture": false
+        },
+        {
+          "turn": 4,
+          "cop_pos": {
+            "row": 4,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 2
+          },
+          "barriers": [],
+          "cop_action": "left",
+          "thief_action": "right",
+          "cop_message": "I believe the thief has moved south-west. Pivoting my approach accordingly.",
+          "thief_message": "Detecting pressure from south; maintaining distance and scanning for exits.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 5,
+          "cop_pos": {
+            "row": 3,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "barriers": [],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I have identified a potential hiding zone near row 4 and will intercept.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 6,
+          "cop_pos": {
+            "row": 3,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "up",
+          "cop_message": "I am deploying a barrier to seal the north-west escape path.",
+          "thief_message": "Detecting pressure from south-east; maintaining distance and scanning for exits.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 7,
+          "cop_pos": {
+            "row": 2,
+            "col": 3
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "left",
+          "cop_message": "Closing in from the north-east side; barriers are being considered to cut off retreat.",
+          "thief_message": "Detecting pressure from east; maintaining distance and scanning for exits.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 8,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            }
+          ],
+          "cop_action": "left",
+          "thief_action": "down",
+          "cop_message": "I am narrowing the search toward the north corridor and may block an escape route.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 9,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "Scanning the west quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "I may head toward row 3 to throw off the pursuit.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 10,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "Closing in from the west side; barriers are being considered to cut off retreat.",
+          "thief_message": "I think the cop is somewhere to the east, so I will avoid that corridor.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 11,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "Closing in from the west side; barriers are being considered to cut off retreat.",
+          "thief_message": "The cop appears to be approaching from east; executing a diversionary route.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 12,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I am narrowing the search toward the west corridor and may block an escape route.",
+          "thief_message": "The cop appears to be approaching from east; executing a diversionary route.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 13,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "Closing in from the west side; barriers are being considered to cut off retreat.",
+          "thief_message": "The cop appears to be approaching from east; executing a diversionary route.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 14,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I believe the thief has moved west. Pivoting my approach accordingly.",
+          "thief_message": "I think the cop is somewhere to the east, so I will avoid that corridor.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 15,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "Scanning the west quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "I think the cop is somewhere to the east, so I will avoid that corridor.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 16,
+          "cop_pos": {
+            "row": 1,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "down",
+          "cop_message": "I believe the thief has moved west. Pivoting my approach accordingly.",
+          "thief_message": "Staying mobile and unpredictable \u2014 the central path looks risky right now.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 17,
+          "cop_pos": {
+            "row": 2,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I believe the thief has moved south-west. Pivoting my approach accordingly.",
+          "thief_message": "I think the cop is somewhere to the north-east, so I will avoid that corridor.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 18,
+          "cop_pos": {
+            "row": 3,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 4,
+            "col": 1
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "down",
+          "cop_message": "I believe the thief has moved south-west. Pivoting my approach accordingly.",
+          "thief_message": "The cop appears to be approaching from north-east; executing a diversionary route.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 19,
+          "cop_pos": {
+            "row": 4,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 4,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "cop_action": "down",
+          "thief_action": "left",
+          "cop_message": "I believe the thief has moved south-west. Pivoting my approach accordingly.",
+          "thief_message": "I will feint north-east and then cut back \u2014 unpredictability is my best ally.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 20,
+          "cop_pos": {
+            "row": 4,
+            "col": 2
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 2
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "up",
+          "cop_message": "Closing in from the west side; barriers are being considered to cut off retreat.",
+          "thief_message": "I am slipping toward the east edge to exploit any open lanes.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 21,
+          "cop_pos": {
+            "row": 4,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 4,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 2
+            }
+          ],
+          "cop_action": "left",
+          "thief_action": "down",
+          "cop_message": "My radar suggests the thief is somewhere to the west. Adjusting pursuit angle.",
+          "thief_message": "I may head toward row 2 to throw off the pursuit.",
+          "distance": 1,
+          "capture": false
+        },
+        {
+          "turn": 22,
+          "cop_pos": {
+            "row": 4,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 3,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 1
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "up",
+          "cop_message": "My radar suggests the thief is somewhere to the west. Adjusting pursuit angle.",
+          "thief_message": "The east flank looks open. Moving to maximise my escape options.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 23,
+          "cop_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "up",
+          "cop_message": "I am deploying a barrier to seal the north-west escape path.",
+          "thief_message": "Detecting pressure from south-east; maintaining distance and scanning for exits.",
+          "distance": 2,
+          "capture": false
+        },
+        {
+          "turn": 24,
+          "cop_pos": {
+            "row": 3,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 1,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 1
+            },
+            {
+              "row": 3,
+              "col": 1
+            }
+          ],
+          "cop_action": "barrier",
+          "thief_action": "up",
+          "cop_message": "Closing in from the north-west side; barriers are being considered to cut off retreat.",
+          "thief_message": "Detecting pressure from south-east; maintaining distance and scanning for exits.",
+          "distance": 3,
+          "capture": false
+        },
+        {
+          "turn": 25,
+          "cop_pos": {
+            "row": 2,
+            "col": 1
+          },
+          "thief_pos": {
+            "row": 2,
+            "col": 0
+          },
+          "barriers": [
+            {
+              "row": 3,
+              "col": 3
+            },
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 2
+            },
+            {
+              "row": 4,
+              "col": 1
+            },
+            {
+              "row": 3,
+              "col": 1
+            }
+          ],
+          "cop_action": "up",
+          "thief_action": "down",
+          "cop_message": "Scanning the west quadrant \u2014 the suspect cannot hide forever.",
+          "thief_message": "The west flank looks open. Moving to maximise my escape options.",
+          "distance": 1,
+          "capture": false
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "cop": 60,
+    "thief": 50
+  },
+  "evidence": {
+    "run_log": "outputs/run_log.txt",
+    "mcp_log": "reports/mcp_run_log.md",
+    "figures": [
+      "figures/score_by_subgame.png",
+      "figures/distance_over_time.png",
+      "figures/game_paths.png",
+      "figures/barrier_map.png"
+    ]
+  }
+}

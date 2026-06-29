@@ -1,0 +1,15 @@
+[12:26:25] === AI2 HW6 Orchestrator starting ===
+[12:26:25] Config: grid=[5, 5], games=6, max_moves=25
+[12:26:25] Cop MCP tools: ['get_cop_observation', 'receive_thief_message', 'send_cop_message', 'propose_cop_action', 'place_barrier', 'get_game_rules']
+[12:26:25] Thief MCP tools: ['get_thief_observation', 'receive_cop_message', 'send_thief_message', 'propose_thief_action', 'get_game_rules']
+[12:26:25] Running full game (6 sub-games)...
+[12:26:25] Game complete in 0.01s
+[12:26:25]   Sub-game 1: winner=thief, moves=25, cop=5, thief=10
+[12:26:25]   Sub-game 2: winner=cop, moves=20, cop=20, thief=5
+[12:26:25]   Sub-game 3: winner=thief, moves=25, cop=5, thief=10
+[12:26:25]   Sub-game 4: winner=cop, moves=24, cop=20, thief=5
+[12:26:25]   Sub-game 5: winner=thief, moves=25, cop=5, thief=10
+[12:26:25]   Sub-game 6: winner=thief, moves=25, cop=5, thief=10
+[12:26:25] Totals — Cop: 60, Thief: 50
+[12:26:25] Registering final observations with MCP servers...
+[12:26:25] Reports saved: ['reports/internal_game_report.json', 'outputs/email_report_body.json', 'outputs/full_game_log.json', 'outputs/metrics.json']

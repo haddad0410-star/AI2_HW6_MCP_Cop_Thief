@@ -1,0 +1,31 @@
+{
+  "version": "1.00",
+  "group_name": "Edward-Donia-HW6",
+  "students": [
+    {"name": "Edward Haddad", "id": "214083115"},
+    {"name": "Donia Naser", "id": "212810493"}
+  ],
+  "github_repo": "https://github.com/haddad0410-star/AI2_HW6_MCP_Cop_Thief",
+  "cop_mcp_url": "http://localhost:8001/mcp",
+  "thief_mcp_url": "http://localhost:8002/mcp",
+  "timezone": "Asia/Jerusalem",
+  "grid_size": [5, 5],
+  "max_moves": 25,
+  "num_games": 6,
+  "max_barriers": 5,
+  "turn_order": "thief_first",
+  "allow_diagonal": false,
+  "random_seed": 42,
+  "observation_radius": 2,
+  "scoring": {
+    "cop_win": 20,
+    "thief_win": 10,
+    "cop_loss": 5,
+    "thief_loss": 5
+  },
+  "gmail": {
+    "recipient": "rmisegal+uoh26b@gmail.com",
+    "dry_run": true,
+    "credentials_dir_env": "GOOGLE_CREDENTIALS_DIR"
+  }
+}

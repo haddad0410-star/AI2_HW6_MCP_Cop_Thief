@@ -1,0 +1,345 @@
+{
+  "group_name": "Edward-Donia-HW6",
+  "students": [
+    {
+      "name": "Edward Haddad",
+      "id": "214083115"
+    },
+    {
+      "name": "Donia Naser",
+      "id": "212810493"
+    }
+  ],
+  "github_repo": "https://github.com/haddad0410-star/AI2_HW6_MCP_Cop_Thief",
+  "cop_mcp_url": "http://localhost:8001/mcp",
+  "thief_mcp_url": "http://localhost:8002/mcp",
+  "timezone": "Asia/Jerusalem",
+  "sub_games": [
+    {
+      "sub_game_id": 1,
+      "grid_size": [
+        5,
+        5
+      ],
+      "winner": "thief",
+      "moves": 25,
+      "capture": false,
+      "cop_score": 5,
+      "thief_score": 10,
+      "initial_positions": {
+        "cop": {
+          "row": 0,
+          "col": 1
+        },
+        "thief": {
+          "row": 4,
+          "col": 1
+        }
+      },
+      "final_positions": {
+        "cop": {
+          "row": 0,
+          "col": 2
+        },
+        "thief": {
+          "row": 0,
+          "col": 4
+        }
+      },
+      "barriers": [
+        {
+          "row": 0,
+          "col": 1
+        },
+        {
+          "row": 1,
+          "col": 1
+        },
+        {
+          "row": 2,
+          "col": 1
+        },
+        {
+          "row": 2,
+          "col": 2
+        }
+      ]
+    },
+    {
+      "sub_game_id": 2,
+      "grid_size": [
+        5,
+        5
+      ],
+      "winner": "cop",
+      "moves": 20,
+      "capture": true,
+      "cop_score": 20,
+      "thief_score": 5,
+      "initial_positions": {
+        "cop": {
+          "row": 1,
+          "col": 3
+        },
+        "thief": {
+          "row": 4,
+          "col": 1
+        }
+      },
+      "final_positions": {
+        "cop": {
+          "row": 1,
+          "col": 0
+        },
+        "thief": {
+          "row": 1,
+          "col": 0
+        }
+      },
+      "barriers": [
+        {
+          "row": 2,
+          "col": 3
+        },
+        {
+          "row": 4,
+          "col": 2
+        },
+        {
+          "row": 4,
+          "col": 1
+        }
+      ]
+    },
+    {
+      "sub_game_id": 3,
+      "grid_size": [
+        5,
+        5
+      ],
+      "winner": "thief",
+      "moves": 25,
+      "capture": false,
+      "cop_score": 5,
+      "thief_score": 10,
+      "initial_positions": {
+        "cop": {
+          "row": 2,
+          "col": 3
+        },
+        "thief": {
+          "row": 1,
+          "col": 1
+        }
+      },
+      "final_positions": {
+        "cop": {
+          "row": 2,
+          "col": 1
+        },
+        "thief": {
+          "row": 1,
+          "col": 0
+        }
+      },
+      "barriers": [
+        {
+          "row": 0,
+          "col": 2
+        },
+        {
+          "row": 1,
+          "col": 2
+        },
+        {
+          "row": 3,
+          "col": 2
+        },
+        {
+          "row": 1,
+          "col": 1
+        },
+        {
+          "row": 3,
+          "col": 1
+        }
+      ]
+    },
+    {
+      "sub_game_id": 4,
+      "grid_size": [
+        5,
+        5
+      ],
+      "winner": "cop",
+      "moves": 24,
+      "capture": true,
+      "cop_score": 20,
+      "thief_score": 5,
+      "initial_positions": {
+        "cop": {
+          "row": 2,
+          "col": 4
+        },
+        "thief": {
+          "row": 1,
+          "col": 4
+        }
+      },
+      "final_positions": {
+        "cop": {
+          "row": 1,
+          "col": 0
+        },
+        "thief": {
+          "row": 1,
+          "col": 0
+        }
+      },
+      "barriers": [
+        {
+          "row": 2,
+          "col": 4
+        },
+        {
+          "row": 1,
+          "col": 4
+        },
+        {
+          "row": 1,
+          "col": 3
+        },
+        {
+          "row": 1,
+          "col": 2
+        },
+        {
+          "row": 2,
+          "col": 1
+        }
+      ]
+    },
+    {
+      "sub_game_id": 5,
+      "grid_size": [
+        5,
+        5
+      ],
+      "winner": "thief",
+      "moves": 25,
+      "capture": false,
+      "cop_score": 5,
+      "thief_score": 10,
+      "initial_positions": {
+        "cop": {
+          "row": 4,
+          "col": 4
+        },
+        "thief": {
+          "row": 1,
+          "col": 4
+        }
+      },
+      "final_positions": {
+        "cop": {
+          "row": 3,
+          "col": 1
+        },
+        "thief": {
+          "row": 4,
+          "col": 4
+        }
+      },
+      "barriers": [
+        {
+          "row": 2,
+          "col": 4
+        },
+        {
+          "row": 3,
+          "col": 3
+        },
+        {
+          "row": 2,
+          "col": 2
+        },
+        {
+          "row": 1,
+          "col": 2
+        },
+        {
+          "row": 1,
+          "col": 1
+        }
+      ]
+    },
+    {
+      "sub_game_id": 6,
+      "grid_size": [
+        5,
+        5
+      ],
+      "winner": "thief",
+      "moves": 25,
+      "capture": false,
+      "cop_score": 5,
+      "thief_score": 10,
+      "initial_positions": {
+        "cop": {
+          "row": 1,
+          "col": 4
+        },
+        "thief": {
+          "row": 2,
+          "col": 1
+        }
+      },
+      "final_positions": {
+        "cop": {
+          "row": 2,
+          "col": 1
+        },
+        "thief": {
+          "row": 2,
+          "col": 0
+        }
+      },
+      "barriers": [
+        {
+          "row": 3,
+          "col": 3
+        },
+        {
+          "row": 1,
+          "col": 2
+        },
+        {
+          "row": 4,
+          "col": 2
+        },
+        {
+          "row": 4,
+          "col": 1
+        },
+        {
+          "row": 3,
+          "col": 1
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "cop": 60,
+    "thief": 50
+  },
+  "evidence": {
+    "run_log": "outputs/run_log.txt",
+    "mcp_log": "reports/mcp_run_log.md",
+    "figures": [
+      "figures/score_by_subgame.png",
+      "figures/distance_over_time.png",
+      "figures/game_paths.png",
+      "figures/barrier_map.png"
+    ]
+  }
+}

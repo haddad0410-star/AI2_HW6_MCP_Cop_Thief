@@ -1,0 +1,12 @@
+{
+  "version": "1.00",
+  "gmail": {
+    "max_sends_per_hour": 10,
+    "max_sends_per_day": 50,
+    "cooldown_seconds": 5
+  },
+  "mcp_calls": {
+    "max_calls_per_turn": 20,
+    "timeout_seconds": 30
+  }
+}

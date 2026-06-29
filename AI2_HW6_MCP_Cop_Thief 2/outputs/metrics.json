@@ -1,0 +1,9 @@
+{
+  "cop_total": 60,
+  "thief_total": 50,
+  "num_sub_games": 6,
+  "cop_wins": 2,
+  "thief_wins": 4,
+  "avg_moves": 24.0,
+  "total_barriers": 27
+}
